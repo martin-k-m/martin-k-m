@@ -1,14 +1,27 @@
-<img src="https://raw.githubusercontent.com/martin-k-m/martin-k-m/assets/profile.svg" width="100%" alt="Martin Muskov: member of technical staff at Quarter, CTO at Credda, Inc., studying electrical engineering at UC Santa Cruz. Credda ships the fix for something that broke in production: it reproduces the failure, diagnoses the cause, writes the patch and proves it with a test, and proposes rather than merges. twill is a language where tensors are the primitive, shape errors are caught before the program runs, differentiation is syntax, and the compiler is written in twill. Then oracle, arc, quorum, strata, quarry, lincheck, capsule, drift and tandem, one line each." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="header/header-dark.svg">
+  <img src="header/header-light.svg" width="100%" alt="Martin Muskov. Member of Technical Staff at Quarter and CTO at Credda. Electrical engineering at UC Santa Cruz. Builds systems software: a programming language, storage engines, consensus, and open tools for money.">
+</picture>
 
-<br/>
+### Now
 
-[![Credda](https://img.shields.io/badge/Credda-C2410C?style=flat-square&logo=verifiedbadge&logoColor=white)](https://credda.io)
-[![Quarter](https://img.shields.io/badge/Quarter-6050DC?style=flat-square)](https://quarterfi.com)
-[![twill](https://img.shields.io/badge/twill-4FB79B?style=flat-square&logo=go&logoColor=white)](https://twill-lang.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/martin-muskov/)
-[![Email](https://img.shields.io/badge/martinkmuskov@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:martinkmuskov@gmail.com)
-[![Website](https://img.shields.io/badge/martin--k--m.github.io-2B2820?style=flat-square&logo=react&logoColor=white)](https://martin-k-m.github.io)
+**[Quarter](https://github.com/quarterso)**: open-source tools for money in software. Read bank and payment files, prove every payout reached the bank, and keep receipts anyone can check. Every answer shows its source.
 
-<br/>
+**[Credda](https://credda.io)**: quality assurance and security for the agentic era. The engine reproduces a failure, finds the cause, writes the fix and proves it with a test.
 
-<img src="nagare/nagare.svg" width="100%" alt="A year of my GitHub activity drawn as an ink river by nagare: each repository is a current whose width is how much I worked on it, with one koi per project." />
+### Selected work
+
+| Project | What it is | |
+|---|---|---|
+| [**twill**](https://github.com/twill-lang/twill) | A tensor-first programming language for AI and ML. Shape errors are caught before the program runs, differentiation is part of the language, and the compiler is written in twill. | Go |
+| [**arc**](https://github.com/martin-k-m/arc) | An execution cache: dependency tracing, a task graph and a remote cache. | Rust |
+| [**quarter**](https://github.com/quarterso/quarter) | Open tools for money in software: readers for bank and payment files, payout proofs, pipelines with receipts, an MCP server. | Rust, Python |
+| [**quorum**](https://github.com/martin-k-m/quorum) | A Raft-replicated, linearizable key-value store, with a deterministic network simulator and a linearizability checker. | Go |
+| [**strata**](https://github.com/martin-k-m/strata) | An LSM-tree storage engine with a write-ahead log, tested by truncating and corrupting the log at every byte. | Java |
+| [**tandem**](https://github.com/martin-k-m/tandem) | Durable workflow orchestration. | Java |
+
+### Elsewhere
+
+[Website](https://martin-k-m.github.io) · [LinkedIn](https://www.linkedin.com/in/martin-muskov/) · [martinkmuskov@gmail.com](mailto:martinkmuskov@gmail.com)
+
+Looking for Summer 2027 internships in software, data and ML engineering.

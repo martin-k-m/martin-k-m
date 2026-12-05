@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="t d">
+<title id="t">Martin Muskov</title>
+<desc id="d">Member of Technical Staff at Quarter and CTO at Credda. Electrical engineering at UC Santa Cruz. Builds systems software: a programming language, storage engines, consensus, and open tools for money.</desc>
+<defs>
+  <clipPath id="r"><rect width="1200" height="400" rx="18"/></clipPath>
+  <radialGradient id="gb"><stop offset="0" stop-color="#4285F4" stop-opacity="0.22"/><stop offset="1" stop-color="#4285F4" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gv"><stop offset="0" stop-color="#7C5CFF" stop-opacity="0.22"/><stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/></radialGradient>
+  <radialGradient id="core"><stop offset="0" stop-color="#4285F4" stop-opacity="0.9"/><stop offset="1" stop-color="#4285F4" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#0B1220" fill-opacity="0.06"/></pattern>
+</defs>
+<g clip-path="url(#r)">
+  <rect width="1200" height="400" fill="#F7F8FB"/>
+  <rect width="1200" height="400" fill="url(#dots)"/>
+  <circle cx="980" cy="120" r="300" fill="url(#gb)">
+    <animate attributeName="cx" values="980;900;1010;980" dur="22s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="120;180;90;120" dur="22s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="760" cy="360" r="260" fill="url(#gv)">
+    <animate attributeName="cx" values="760;840;700;760" dur="28s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="360;300;380;360" dur="28s" repeatCount="indefinite"/>
+  </circle>
+  <g transform="rotate(-18 935 200)"><path id="o0" d="M 765 200 a 170 62 0 1 0 340 0 a 170 62 0 1 0 -340 0" fill="none" stroke="#0B1220" stroke-opacity="0.14" stroke-width="1"/><circle r="4.0" fill="#4285F4"><animateMotion dur="11s" repeatCount="indefinite" rotate="auto"><mpath href="#o0"/></animateMotion></circle></g><g transform="rotate(24 935 200)"><path id="o1" d="M 813 200 a 122 44 0 1 0 244 0 a 122 44 0 1 0 -244 0" fill="none" stroke="#0B1220" stroke-opacity="0.14" stroke-width="1"/><circle r="3.4" fill="#7C5CFF"><animateMotion dur="17s" repeatCount="indefinite" rotate="auto"><mpath href="#o1"/></animateMotion></circle></g><g transform="rotate(-40 935 200)"><path id="o2" d="M 855 200 a 80 30 0 1 0 160 0 a 80 30 0 1 0 -160 0" fill="none" stroke="#0B1220" stroke-opacity="0.14" stroke-width="1"/><circle r="2.8" fill="#4285F4"><animateMotion dur="25s" repeatCount="indefinite" rotate="auto"><mpath href="#o2"/></animateMotion></circle></g>
+  <circle cx="935" cy="200" r="34" fill="url(#core)">
+    <animate attributeName="r" values="30;38;30" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="935" cy="200" r="5" fill="#0B1220"/>
+  <g opacity="1"><animate attributeName="opacity" values="0;1" dur="0.9s" begin="0.1s" fill="freeze"/>
+    <text x="72" y="96" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="15" letter-spacing="2.4" fill="#7A8699">SYSTEMS · DATA · MONEY</text>
+  </g>
+  <g opacity="1"><animate attributeName="opacity" values="0;1" dur="0.9s" begin="0.25s" fill="freeze"/>
+    <text x="68" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-2.4" fill="#0B1220">Martin Muskov</text>
+  </g>
+  <rect x="72" y="206" width="132" height="3" rx="1.5" fill="#4285F4">
+    <animate attributeName="width" values="0;132" dur="1.1s" begin="0.5s" fill="freeze"/>
+  </rect>
+  <g opacity="1"><animate attributeName="opacity" values="0;1" dur="0.9s" begin="0.6s" fill="freeze"/>
+    <text x="72" y="256" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#0B1220">Member of Technical Staff at Quarter  ·  CTO at Credda</text>
+  </g>
+  <g opacity="1"><animate attributeName="opacity" values="0;1" dur="0.9s" begin="0.85s" fill="freeze"/>
+    <text x="72" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="19" fill="#47546A">Electrical engineering at UC Santa Cruz. I build systems software:</text>
+    <text x="72" y="326" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="19" fill="#47546A">a programming language, storage engines, consensus, and open tools for money.</text>
+  </g>
+</g>
+</svg>
