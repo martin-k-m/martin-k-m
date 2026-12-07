@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="t d">
 <title id="t">Martin Muskov</title>
-<desc id="d">Member of Technical Staff at Quarter and CTO at Achilles. Electrical engineering at UC Santa Cruz. Builds systems software: a programming language, storage engines, consensus, and open tools for money.</desc>
+<desc id="d">CTO at Achilles and Member of Technical Staff at Quarter. Electrical engineering at UC Santa Cruz. Builds systems software: a programming language, storage engines, consensus, and open tools for money.</desc>
 <defs>
   <clipPath id="r"><rect width="1200" height="400" rx="18"/></clipPath>
   <radialGradient id="gb"><stop offset="0" stop-color="#4285F4" stop-opacity="0.55"/><stop offset="1" stop-color="#4285F4" stop-opacity="0"/></radialGradient>
@@ -34,7 +34,7 @@
     <animate attributeName="width" values="0;132" dur="1.1s" begin="0.5s" fill="freeze"/>
   </rect>
   <g opacity="1"><animate attributeName="opacity" values="0;1" dur="0.9s" begin="0.6s" fill="freeze"/>
-    <text x="72" y="256" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#F4F6FB">Member of Technical Staff at Quarter  ·  CTO at Achilles</text>
+    <text x="72" y="256" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#F4F6FB">CTO at Achilles  ·  Member of Technical Staff at Quarter</text>
   </g>
   <g opacity="1"><animate attributeName="opacity" values="0;1" dur="0.9s" begin="0.85s" fill="freeze"/>
     <text x="72" y="298" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="19" fill="#A7B1C2">Electrical engineering at UC Santa Cruz. I build systems software:</text>
