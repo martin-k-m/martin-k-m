@@ -40,7 +40,7 @@ def build(t):
         )
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t d">
 <title id="t">Martin Muskov</title>
-<desc id="d">Member of Technical Staff at Quarter and CTO at Credda. Electrical engineering at UC Santa Cruz. Builds systems software: a programming language, storage engines, consensus, and open tools for money.</desc>
+<desc id="d">Member of Technical Staff at Quarter and CTO at Achilles. Electrical engineering at UC Santa Cruz. Builds systems software: a programming language, storage engines, consensus, and open tools for money.</desc>
 <defs>
   <clipPath id="r"><rect width="{W}" height="{H}" rx="18"/></clipPath>
   <radialGradient id="gb"><stop offset="0" stop-color="{t["blue"]}" stop-opacity="{t["blob_op"]}"/><stop offset="1" stop-color="{t["blue"]}" stop-opacity="0"/></radialGradient>
@@ -74,7 +74,7 @@ def build(t):
     <animate attributeName="width" values="0;132" dur="1.1s" begin="0.5s" fill="freeze"/>
   </rect>
   <g opacity="1">{fade("0.6s")}
-    <text x="72" y="256" font-family="{FONT}" font-size="24" font-weight="600" fill="{t["text"]}">Member of Technical Staff at Quarter  ·  CTO at Credda</text>
+    <text x="72" y="256" font-family="{FONT}" font-size="24" font-weight="600" fill="{t["text"]}">Member of Technical Staff at Quarter  ·  CTO at Achilles</text>
   </g>
   <g opacity="1">{fade("0.85s")}
     <text x="72" y="298" font-family="{FONT}" font-size="19" fill="{t["sub"]}">Electrical engineering at UC Santa Cruz. I build systems software:</text>

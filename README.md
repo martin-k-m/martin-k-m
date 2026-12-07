@@ -1,13 +1,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="header/header-dark.svg">
-  <img src="header/header-light.svg" width="100%" alt="Martin Muskov. Member of Technical Staff at Quarter and CTO at Credda. Electrical engineering at UC Santa Cruz. Builds systems software: a programming language, storage engines, consensus, and open tools for money.">
+  <img src="header/header-light.svg" width="100%" alt="Martin Muskov. Member of Technical Staff at Quarter and CTO at Achilles. Electrical engineering at UC Santa Cruz. Builds systems software: a programming language, storage engines, consensus, and open tools for money.">
 </picture>
 
 ### Now
 
 **[Quarter](https://github.com/quarterso)**: open-source tools for money in software. Read bank and payment files, prove every payout reached the bank, and keep receipts anyone can check. Every answer shows its source.
 
-**[Credda](https://credda.io)**: quality assurance and security for the agentic era. The engine reproduces a failure, finds the cause, writes the fix and proves it with a test.
+**[Achilles](https://credda.io)**: code security and quality for the agentic era. A GitHub Action that tries to exploit and break your code in a sealed sandbox in your own CI, and reports only the security findings it proved by running them.
 
 ### Selected work
 

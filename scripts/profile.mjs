@@ -3,7 +3,7 @@
 // The README used to be a page of Markdown with six generated images set into
 // it — a banner, four project cards, a footer — each a light/dark pair behind a
 // <picture>, with prose between them. This replaces all of it with a single
-// terminal panel, in Credda's idiom rather than this repository's old one:
+// terminal panel, in Achilles's idiom rather than this repository's old one:
 // monospace throughout, hairlines, a near-black ground, one accent, and the
 // content arranged as commands and their output.
 //
@@ -177,7 +177,7 @@ y += 26;
 out.push(reveal(t, line(PAD, y, "Martin Muskov", { size: 22, cls: "fg", weight: 700 })));
 t += 0.1;
 y += 24;
-out.push(reveal(t, line(PAD, y, "MTS @ Quarter  ·  CTO @ Credda  ·  EE @ UCSC", { size: 13, cls: "mid" })));
+out.push(reveal(t, line(PAD, y, "MTS @ Quarter  ·  CTO @ Achilles  ·  EE @ UCSC", { size: 13, cls: "mid" })));
 t += 0.08;
 y += 19;
 out.push(reveal(t, line(PAD, y, "systems software, and trying to break it before it ships", { size: 13, cls: "dim" })));
@@ -186,7 +186,7 @@ t += 0.5;
 y += 46;
 
 // ── The two that get the space ────────────────────────────────────────────
-// Credda first because it is the one with other people's money in it, twill
+// Achilles first because it is the one with other people's money in it, twill
 // second because it is the one with the most of me in it. Everything else is
 // one line each, further down, which is the honest weighting.
 function feature({ cmd, title, blurb, checks, meta, href }) {
@@ -228,16 +228,16 @@ function feature({ cmd, title, blurb, checks, meta, href }) {
 
 out.push(
   feature({
-    cmd: "credda --what",
-    title: "Credda",
+    cmd: "achilles --what",
+    title: "Achilles",
     blurb: [
-      "Something broke in production. Credda ships the fix: it prepares an",
-      "environment, reproduces the failure, captures the signature as evidence,",
-      "diagnoses the cause, writes the patch, and proves it with a test that",
-      "fails before and passes after. A person reviews a diff, not a bug report.",
+      "Code security and quality for the agentic era. A GitHub Action that",
+      "tries to exploit and break your code in a sealed sandbox in your own",
+      "CI, and reports only the security findings it proved by running them.",
+      "Model-written fixes proven by a test are being built.",
     ],
     checks: [
-      "reproduction is the gate, not a step",
+      "no exploit, no finding",
       "every material claim cites a recorded artifact",
       "it proposes, and never merges",
     ],
@@ -325,8 +325,8 @@ const H = y;
 
 function render() {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="title desc" fill="none">
-<title id="title">Martin Muskov — Credda, twill, and everything else</title>
-<desc id="desc">A terminal panel that boots: it types each command and streams the reply. whoami gives the name and what the work is; credda and twill each get a paragraph and three claims; then nine other projects, one line each. The finished panel is the resting state, so nothing here depends on the animation running.</desc>
+<title id="title">Martin Muskov — Achilles, twill, and everything else</title>
+<desc id="desc">A terminal panel that boots: it types each command and streams the reply. whoami gives the name and what the work is; achilles and twill each get a paragraph and three claims; then nine other projects, one line each. The finished panel is the resting state, so nothing here depends on the animation running.</desc>
 <style>
 :root {
 ${THEME}
