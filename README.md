@@ -7,7 +7,7 @@
 
 **[Quarter](https://github.com/quarterso)**: open-source tools for money in software. Read bank and payment files, prove every payout reached the bank, and keep receipts anyone can check. Every answer shows its source.
 
-**[Achilles](https://credda.io)**: code security and quality for the agentic era. A GitHub Action that tries to exploit and break your code in a sealed sandbox in your own CI, and reports only the security findings it proved by running them.
+**[Achilles](https://achilleshq.ai)**: code security and quality for the agentic era. A GitHub Action that tries to exploit and break your code in a sealed sandbox in your own CI, and reports only the security findings it proved by running them.
 
 ### Selected work
 
