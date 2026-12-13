@@ -5,7 +5,7 @@
 
 ### Now
 
-**[Quarter](https://github.com/quarterso)**: the engineering and data company. I build its tools: quarter undo, which records every file an AI coding agent changes and lets you put any of them back, and quarter diff, which compares data files by key, row by row.
+**[Quarter](https://github.com/quarterso)**: the engineering company. I built Kernel, a code editor that shows every change an AI agent makes and can put files back, and Voltage, an app for drawing and simulating circuits. Both are in development.
 
 **[Achilles](https://achilleshq.ai)**: code security and quality for the agentic era. A GitHub Action that tries to exploit and break your code in a sealed sandbox in your own CI, and reports only the security findings it proved by running them.
 
