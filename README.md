@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="header/header-dark.svg">
-  <img src="header/header-light.svg" width="100%" alt="Martin Muskov. CTO at Achilles and Software Engineer at Quarter. Electrical engineering at UC Santa Cruz. Builds systems software: a programming language, storage engines, consensus, and desktop engineering apps.">
+  <img src="header/header-light.svg" width="100%" alt="Martin Muskov. CTO at Achilles and Founder at Quarter. Electrical engineering at UC Santa Cruz. Builds systems software: a programming language, storage engines, consensus, and desktop engineering apps.">
 </picture>
 
 ### Now
