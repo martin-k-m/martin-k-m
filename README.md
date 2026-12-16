@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="header/header-dark.svg">
-  <img src="header/header-light.svg" width="100%" alt="Martin Muskov. CTO at Achilles and Lead Software Engineer at Quarter. Electrical engineering at UC Santa Cruz. Builds systems software: a programming language, storage engines, consensus, and open tools for money.">
+  <img src="header/header-light.svg" width="100%" alt="Martin Muskov. CTO at Achilles and Software Engineer at Quarter. Electrical engineering at UC Santa Cruz. Builds systems software: a programming language, storage engines, consensus, and desktop engineering apps.">
 </picture>
 
 ### Now
 
-**[Quarter](https://github.com/quarterso)**: the engineering company. I built Kernel, a code editor that shows every change an AI agent makes and can put files back, and Voltage, an app for drawing and simulating circuits. Both are in development.
+**[Quarter](https://quarterfi.com)**: the engineering company. I am its founder and software engineer. I design the architecture behind a suite of desktop engineering apps, in development.
 
 **[Achilles](https://achilleshq.ai)**: code security and quality for the agentic era. A GitHub Action that tries to exploit and break your code in a sealed sandbox in your own CI, and reports only the security findings it proved by running them.
 
@@ -15,7 +15,6 @@
 |---|---|---|
 | [**twill**](https://github.com/twill-lang/twill) | A tensor-first programming language for AI and ML. Shape errors are caught before the program runs, differentiation is part of the language, and the compiler is written in twill. | Go |
 | [**arc**](https://github.com/martin-k-m/arc) | An execution cache: dependency tracing, a task graph and a remote cache. | Rust |
-| [**quarter**](https://github.com/quarterso/quarter) | Quarter's earlier open tools: readers for bank and payment files, payout proofs, pipelines with receipts, an MCP server. | Rust, Python |
 | [**quorum**](https://github.com/martin-k-m/quorum) | A Raft-replicated, linearizable key-value store, with a deterministic network simulator and a linearizability checker. | Go |
 | [**strata**](https://github.com/martin-k-m/strata) | An LSM-tree storage engine with a write-ahead log, tested by truncating and corrupting the log at every byte. | Java |
 | [**tandem**](https://github.com/martin-k-m/tandem) | Durable workflow orchestration. | Java |
