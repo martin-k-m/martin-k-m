@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="header/header-dark.svg">
-  <img src="header/header-light.svg" width="100%" alt="Martin Muskov. CTO at Achilles and Founder at Quarter. Electrical engineering at UC Santa Cruz. Builds systems software: a programming language, storage engines, consensus, and desktop engineering apps.">
+  <img src="header/header-light.svg" width="100%" alt="Martin Muskov. CTO at Achilles and Software Engineer at Quarter. Electrical engineering at UC Santa Cruz. Builds systems software: a programming language, storage engines, consensus, and desktop engineering apps.">
 </picture>
 
 ### Now
 
-**[Quarter](https://quarterfi.com)**: the engineering company. I am its founder and software engineer. I design the architecture behind a suite of desktop engineering apps, in development.
+**[Quarter](https://quarterfi.com)**: the engineering company. I founded it and am its software engineer. I design the architecture behind a suite of desktop engineering apps, in development.
 
 **[Achilles](https://achilleshq.ai)**: code security and quality for the agentic era. A GitHub Action that tries to exploit and break your code in a sealed sandbox in your own CI, and reports only the security findings it proved by running them.
 
