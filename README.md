@@ -5,7 +5,7 @@
 
 ### Now
 
-**[Quarter](https://quarterfi.com)**: the engineering company. I founded it and am its software engineer. I design the architecture behind a suite of desktop engineering apps, in development.
+**[Quarter](https://quarterfi.com)**: the engineering company. I founded it and lead the technical side: the roadmap, the release architecture and the desktop app platform.
 
 **[Achilles](https://achilleshq.ai)**: code security and quality for the agentic era. A GitHub Action that tries to exploit and break your code in a sealed sandbox in your own CI, and reports only the security findings it proved by running them.
 
