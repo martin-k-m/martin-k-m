@@ -1,26 +1,36 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header/header-dark.svg">
-  <img src="header/header-light.svg" width="100%" alt="Martin Muskov. CTO at Achilles and Software Engineer at Quarter. Electrical engineering at UC Santa Cruz. Builds systems software: a programming language, storage engines, consensus, and desktop engineering apps.">
-</picture>
+# Martin Muskov
 
-### Now
+I study electrical engineering at UC Santa Cruz (B.S., expected 2029). Alongside
+classes I work part time as founder and software engineer at Quarter and as CTO
+at Achilles. I am looking for a software engineering internship for Summer 2027.
 
-**[Quarter](https://quarterfi.com)**: the engineering company. I founded it and lead the technical side: the roadmap, the release architecture and the desktop app platform.
+## What I build
 
-**[Achilles](https://achilleshq.ai)**: code security and quality for the agentic era. A GitHub Action that tries to exploit and break your code in a sealed sandbox in your own CI, and reports only the security findings it proved by running them.
+I write systems software to learn how it fails: consensus, storage engines and
+query engines. Each project below has tests that try to break it, and a README
+that says what it does not do.
 
-### Selected work
+| Project | What it is |
+|---|---|
+| [**quorum**](https://github.com/martin-k-m/quorum) (Go) | A replicated key-value store built on Raft from the protocol up, with a deterministic network simulator and a linearizability checker. 3,000 operations under injected partitions, 0 violations found. |
+| [**strata**](https://github.com/martin-k-m/strata) (Java) | An LSM-tree storage engine with a write-ahead log and atomic compaction. Crash recovery is tested by truncating the log at every byte offset. |
+| [**drift**](https://github.com/martin-k-m/drift) (Rust) | Compares two CSV files by key instead of by line, so a re-sorted export is not a thousand changes. No dependencies. Checked against a second, naive diff on random tables. |
+| [**quarry**](https://github.com/martin-k-m/quarry) (Python) | A SQL parser and executor over CSV files, standard library only. Checked against SQLite on random queries. |
 
-| Project | What it is | |
-|---|---|---|
-| [**twill**](https://github.com/twill-lang/twill) | A tensor-first programming language for AI and ML. Shape errors are caught before the program runs, differentiation is part of the language, and the compiler is written in twill. | Go |
-| [**arc**](https://github.com/martin-k-m/arc) | An execution cache: dependency tracing, a task graph and a remote cache. | Rust |
-| [**quorum**](https://github.com/martin-k-m/quorum) | A Raft-replicated, linearizable key-value store, with a deterministic network simulator and a linearizability checker. | Go |
-| [**strata**](https://github.com/martin-k-m/strata) | An LSM-tree storage engine with a write-ahead log, tested by truncating and corrupting the log at every byte. | Java |
-| [**tandem**](https://github.com/martin-k-m/tandem) | Durable workflow orchestration. | Java |
+## Work
 
-### Elsewhere
+- **[Quarter](https://quarterfi.com)** (founder and software engineer, part time,
+  since October 2026). I started it and build it myself. It began as a data
+  platform in Python and SQLite with a first open-source release, and I am
+  building desktop apps for engineers around it, with AI coding agents.
+- **[Achilles](https://achilleshq.ai)** (CTO, part time, since May 2026). A
+  pre-product security tool that reports a flaw as proven only when a second,
+  outside check confirms the exploit ran. Much of the code is written by Claude
+  Code agents under my direction.
+- **Converge Insurance** (software engineering intern, summer 2026). I co-built a
+  BI underwriting dashboard and checked its figures against the actuaries'.
 
-[Website](https://martin-k-m.github.io) · [LinkedIn](https://www.linkedin.com/in/martin-muskov/) · [martinkmuskov@gmail.com](mailto:martinkmuskov@gmail.com)
+## Contact
 
-Looking for Summer 2027 internships in software, data and ML engineering.
+[LinkedIn](https://www.linkedin.com/in/martin-muskov/) is the best way to reach
+me. My code is here on [GitHub](https://github.com/martin-k-m).
