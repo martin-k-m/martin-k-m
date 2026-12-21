@@ -23,10 +23,10 @@ that says what it does not do.
   since October 2026). I started it, and I design and build it, programming
   with AI coding agents. It began as a data tool in Python and SQLite, and I am
   now building pre-release desktop apps for engineers.
-- **[Achilles](https://achilleshq.ai)** (CTO, part time, since May 2026). A
-  pre-product security tool that reports a flaw as proven only when a second,
-  outside check confirms the exploit ran. Much of the code is written by Claude
-  Code agents under my direction.
+- **[Achilles](https://achilleshq.ai)** (CTO, part time, since May 2026). I
+  built the engine of a pre-product security tool, programming with Claude Code
+  agents. It reports a flaw as proven only when a second, outside check confirms
+  the exploit ran.
 - **Converge Insurance** (software engineering intern, summer 2026). I co-built a
   BI underwriting dashboard and checked its figures against the actuaries'.
 
