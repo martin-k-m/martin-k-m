@@ -20,9 +20,9 @@ that says what it does not do.
 ## Work
 
 - **[Quarter](https://quarterfi.com)** (founder and software engineer, part time,
-  since October 2026). I started it and build it with AI coding agents. It began
-  as a data tool in Python and SQLite, and I am now building pre-release desktop
-  apps for engineers.
+  since October 2026). I started it, and I design and build it, programming
+  with AI coding agents. It began as a data tool in Python and SQLite, and I am
+  now building pre-release desktop apps for engineers.
 - **[Achilles](https://achilleshq.ai)** (CTO, part time, since May 2026). A
   pre-product security tool that reports a flaw as proven only when a second,
   outside check confirms the exploit ran. Much of the code is written by Claude
