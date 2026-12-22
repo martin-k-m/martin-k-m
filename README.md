@@ -12,7 +12,7 @@ that says what it does not do.
 
 | Project | What it is |
 |---|---|
-| [**quorum**](https://github.com/martin-k-m/quorum) (Go) | A replicated key-value store built on Raft from the protocol up, with a deterministic network simulator and a linearizability checker. 3,000 operations under injected partitions, 0 violations found. |
+| [**quorum**](https://github.com/martin-k-m/quorum) (Go) | A replicated key-value store built on Raft from the protocol up, with a deterministic network simulator and a linearizability checker. Checked with 200 randomized fault runs: about 48,000 operations, 0 violations. |
 | [**strata**](https://github.com/martin-k-m/strata) (Java) | An LSM-tree storage engine with a write-ahead log and atomic compaction. Crash recovery is tested by truncating the log at every byte offset. |
 | [**drift**](https://github.com/martin-k-m/drift) (Rust) | Compares two CSV files by key instead of by line, so a re-sorted export is not a thousand changes. No dependencies. Checked against a second, naive diff on random tables. |
 | [**quarry**](https://github.com/martin-k-m/quarry) (Python) | A SQL parser and executor over CSV files, standard library only. Checked against SQLite on random queries. |
