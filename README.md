@@ -9,7 +9,8 @@
 
 I study electrical engineering at UC Santa Cruz (B.S., expected June 2029). Alongside
 classes I work part time as founder and software engineer at Quarter and as CTO
-at Achilles. I am looking for a software engineering internship for Summer 2027.
+at Achilles. I am looking for software and hardware
+engineering internships for summer 2027.
 
 ## What I build
 
