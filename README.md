@@ -6,7 +6,7 @@ Looking for summer 2027 internships.
 ## Experience
 
 - **[Quarter](https://quarterfi.com)**, founder and software engineer. **Six desktop apps in Rust** for engineers (pre-release).
-- **[Achilles](https://achilleshq.ai)**, software engineer, then CTO. Co-built the first product; then built a security tool
+- **[Achilles](https://achilleshq.ai)**, software engineer, then CTO. Co-built the first product; then built the core of a security tool
   that counts a bug as proven **only after a second program re-runs the attack**.
 - **Converge Insurance**, software engineer intern. Co-built an underwriting dashboard that is **still in use**.
 - **Slugbotics**, rover electrical team. **Researched battery management system (BMS) options** for the 13S4P pack.
@@ -23,7 +23,7 @@ Looking for summer 2027 internships.
 | [**mkm-can**](https://github.com/martin-k-m/mkm-can) (C, C++) | CAN, I2C and SPI libraries, timing analysis and a log checker. **No bound exceeded in 3.2 million simulated frames.** |
 | [**mkm-raft**](https://github.com/martin-k-m/mkm-raft) (Go) | A key-value store on Raft. **0 violations in 200 randomized fault runs**, about 48,000 operations. |
 | [**mkm-detect**](https://github.com/martin-k-m/mkm-detect) (Python, PyTorch) | Fault detection study: a neural network **measured against a rule-based baseline** on held-out runs, split by seed. |
-| [**strata**](https://github.com/martin-k-m/strata) (Java) | A storage engine. Crash recovery tested by **cutting its log at all 3,003 lengths**. |
+| [**strata**](https://github.com/martin-k-m/strata) (Java) | A storage engine. Crash recovery tested by **cutting its log at every byte offset**. |
 | [**drift**](https://github.com/martin-k-m/drift) (Rust) | Compares tables by key, **published on crates.io**. |
 
 ## Open source
