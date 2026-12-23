@@ -1,62 +1,32 @@
 # Martin Muskov
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header/trace-dark.svg">
-  <img alt="A simulated serial line sending the thirteen characters of MARTIN MUSKOV" src="header/trace-light.svg" width="100%">
-</picture>
+Software and hardware engineer. Electrical engineering at UC Santa Cruz (June 2029).
+Looking for summer 2027 internships.
 
-<sub>My UART transmitter, simulated, sending my name. Each byte is a low start bit, eight data bits lowest first and a high stop bit.</sub>
+## Experience
 
-I study electrical engineering at UC Santa Cruz (B.S., expected June 2029). Alongside
-classes I work part time as founder and software engineer at Quarter and as CTO
-at Achilles. I am looking for software and hardware
-engineering internships for summer 2027.
-
-## What I build
-
-Python is my main language. I write systems software to learn how it fails: consensus, storage engines and
-query engines. Each project below has tests that try to break it, and a README
-that says what it does not do.
-
-| Project | What it is |
-|---|---|
-| [**quorum**](https://github.com/martin-k-m/quorum) (Go) | A replicated key-value store built on Raft from the protocol up, with a deterministic network simulator and a linearizability checker. Checked with 200 randomized fault runs: about 48,000 operations, 0 violations. Has a live dashboard in React, Go and Postgres. |
-| [**quarry**](https://github.com/martin-k-m/quarry) (Python) | A SQL parser and executor over CSV files, standard library only. Filters, joins and grouping checked against SQLite on random queries. |
-| [**strata**](https://github.com/martin-k-m/strata) (Java) | An LSM-tree storage engine with a write-ahead log. Compaction commits by an atomic manifest rename. Crash recovery is tested by cutting the log at all 3,003 lengths and flipping each of 2,501 bytes. |
-| [**sift**](https://github.com/martin-k-m/sift) (Python) | Queries CSV and JSONL from the terminal, standard library only. Filtering streams row by row. Filtering and grouping checked against SQLite on random queries. |
-| [**drift**](https://github.com/martin-k-m/drift) (Rust) | Compares two CSV files by key instead of by line, so a re-sorted export is not a thousand changes. No dependencies. Checked against a second, naive diff on random tables. |
-| [**lincheck**](https://github.com/martin-k-m/lincheck) (Go) | quorum's linearizability checker, pointed at other systems: no violation in 7,200 operations against a 3-node etcd cluster with faults injected. |
-
-### Hardware and embedded
-
-All of this is simulation: none of it has run on a chip or board. Each name links to the code, and
-[the site](https://martin-k-m.github.io) has the results and figures.
-
-| Project | What it is |
-|---|---|
-| [**canlite**](https://github.com/martin-k-m/canlite) (C) | CAN, ISO-TP, I2C and SPI libraries. A worst-case timing analysis for CAN messages held on 3.2 million simulated frames. |
-| [**rtl-uart**](https://github.com/martin-k-m/rtl-uart) (Verilog) | A serial port and a FIFO between two clocks: 80,000 words crossed in order. |
-| [**regforge**](https://github.com/martin-k-m/regforge) (SystemVerilog, Python) | One register map in; a register block (simple bus or APB), C header and testbench out. |
-| [**packlab**](https://github.com/martin-k-m/packlab) (Python) | A battery pack and an automated test bench with mock instruments: all 8 injected faults caught. |
-| [**tracelite**](https://github.com/martin-k-m/tracelite) (C++20) | Finds timing and protocol faults in CAN and I2C logs. |
-
-## Open source
-
-- [LibCST #1519](https://github.com/Instagram/LibCST/pull/1519) (Meta): fixes a
-  `RecursionError` when pickling two matcher types, with a test. Awaiting review.
-
-## Work
-
-- **[Quarter](https://quarterfi.com)** (founder and software engineer, part time,
-  since October 2026). I started it, and I design and build it. I also built a data tool in Python and SQLite, and I am
-  now building pre-release desktop apps for engineers.
-- **[Achilles](https://achilleshq.ai)** (CTO, part time, since May 2026). I
-  built the core of a pre-release security tool. It counts a bug as proven only after a second program re-runs the attack
-  and confirms it.
-- **Converge Insurance** (software engineering intern, summer 2026). I co-built a
-  BI underwriting dashboard and checked its figures against the actuaries'.
+- **[Quarter](https://quarterfi.com)**, founder and software engineer. **Five desktop apps in Rust** for engineers (pre-release).
+- **[Achilles](https://achilleshq.ai)**, software engineer, then CTO. Co-built the first product; then built a security tool
+  that counts a bug as proven **only after a second program re-runs the attack**.
+- **Converge Insurance**, software engineer intern. Co-built an underwriting dashboard that is **still in use**.
+- **Slugbotics**, rover electrical team. **Researched battery management system (BMS) options** for the 13S4P pack.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/martin-muskov/) is the best way to reach
-me. My code is here on [GitHub](https://github.com/martin-k-m).
+[martinkmuskov@gmail.com](mailto:martinkmuskov@gmail.com) · [LinkedIn](https://www.linkedin.com/in/martin-muskov/) · [Website](https://martin-k-m.github.io)
+
+## Projects
+
+| Project | What it is |
+|---|---|
+| [**quorum**](https://github.com/martin-k-m/quorum) (Go) | A key-value store on Raft. **0 violations in 200 randomized fault runs**, about 48,000 operations. |
+| [**canlite**](https://github.com/martin-k-m/canlite) (C) | CAN, I2C and SPI libraries with worst-case CAN timing analysis. **No bound exceeded in 3.2 million simulated frames.** |
+| [**rtl-uart**](https://github.com/martin-k-m/rtl-uart) (Verilog) | A serial port and a clock-crossing FIFO. **80,000 words crossed in order** in simulation. |
+| [**strata**](https://github.com/martin-k-m/strata) (Java) | A storage engine. Crash recovery tested by **cutting its log at all 3,003 lengths**. |
+| [**regforge**](https://github.com/martin-k-m/regforge) (SystemVerilog, Python) | One register map in; hardware block, C header and testbench out. **Its testbench caught every planted bug.** |
+| [**drift**](https://github.com/martin-k-m/drift) (Rust) | Compares tables by key, **published on crates.io**. |
+
+## Open source
+
+- [Opened a pull request to Meta's LibCST](https://github.com/Instagram/LibCST/pull/1519) fixing a crash when pickling two matcher types, with a test.
+- Reported two bugs in etcd's watch code: [a watcher that is never removed](https://github.com/etcd-io/etcd/issues/22294) and [a possible panic on Windows](https://github.com/etcd-io/etcd/issues/22296).
