@@ -6,7 +6,7 @@ at Achilles. I am looking for a software engineering internship for Summer 2027.
 
 ## What I build
 
-I write systems software to learn how it fails: consensus, storage engines and
+Python is my main language. I write systems software to learn how it fails: consensus, storage engines and
 query engines. Each project below has tests that try to break it, and a README
 that says what it does not do.
 
