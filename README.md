@@ -19,11 +19,11 @@ Looking for summer 2027 internships.
 
 | Project | What it is |
 |---|---|
-| [**quorum**](https://github.com/martin-k-m/quorum) (Go) | A key-value store on Raft. **0 violations in 200 randomized fault runs**, about 48,000 operations. |
-| [**canlite**](https://github.com/martin-k-m/canlite) (C) | CAN, I2C and SPI libraries with worst-case CAN timing analysis. **No bound exceeded in 3.2 million simulated frames.** |
-| [**rtl-uart**](https://github.com/martin-k-m/rtl-uart) (Verilog) | A serial port and a clock-crossing FIFO. **80,000 words crossed in order** in the testbench. |
+| [**mkm-chip**](https://github.com/martin-k-m/mkm-chip) (Verilog, SystemVerilog) | A serial port, a clock-crossing FIFO and a register generator. **80,000 words crossed in order** in the testbench. |
+| [**mkm-can**](https://github.com/martin-k-m/mkm-can) (C, C++) | CAN, I2C and SPI libraries, timing analysis and a log checker. **No bound exceeded in 3.2 million simulated frames.** |
+| [**mkm-raft**](https://github.com/martin-k-m/mkm-raft) (Go) | A key-value store on Raft. **0 violations in 200 randomized fault runs**, about 48,000 operations. |
+| [**mkm-detect**](https://github.com/martin-k-m/mkm-detect) (Python, PyTorch) | Finds faulty Raft runs: a neural network against hand-written rules. **The rules win**, on held-out runs. |
 | [**strata**](https://github.com/martin-k-m/strata) (Java) | A storage engine. Crash recovery tested by **cutting its log at all 3,003 lengths**. |
-| [**regforge**](https://github.com/martin-k-m/regforge) (SystemVerilog, Python) | One register map in; hardware block, C header and testbench out. **Its testbench caught every planted bug.** |
 | [**drift**](https://github.com/martin-k-m/drift) (Rust) | Compares tables by key, **published on crates.io**. |
 
 ## Open source
