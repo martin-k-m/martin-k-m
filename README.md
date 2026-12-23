@@ -27,8 +27,18 @@ that says what it does not do.
 | [**drift**](https://github.com/martin-k-m/drift) (Rust) | Compares two CSV files by key instead of by line, so a re-sorted export is not a thousand changes. No dependencies. Checked against a second, naive diff on random tables. |
 | [**lincheck**](https://github.com/martin-k-m/lincheck) (Go) | quorum's linearizability checker, pointed at other systems: no violation in 7,200 operations against a 3-node etcd cluster with faults injected. |
 
-Newer work, still private: CAN and I2C libraries in C and C++, a UART and a
-register generator in Verilog and SystemVerilog, all tested in simulation.
+### Hardware and embedded
+
+All of this is simulation: none of it has run on a chip or board. The code is in private repositories for now,
+so each name links to a page with the results and a figure.
+
+| Project | What it is |
+|---|---|
+| [**canlite**](https://martin-k-m.github.io/projects/canlite/) (C) | CAN, ISO-TP, I2C and SPI libraries. A worst-case timing analysis for CAN messages held on 3.2 million simulated frames. |
+| [**rtl-uart**](https://martin-k-m.github.io/projects/rtl-uart/) (Verilog) | A serial port and a FIFO between two clocks: 80,000 words crossed in order. |
+| [**regforge**](https://martin-k-m.github.io/projects/regforge/) (SystemVerilog, Python) | One register map in; a register block (simple bus or APB), C header and testbench out. |
+| [**packlab**](https://martin-k-m.github.io/projects/packlab/) (Python) | A battery pack and an automated test bench with mock instruments: all 8 injected faults caught. |
+| [**tracelite**](https://martin-k-m.github.io/projects/tracelite/) (C++20) | Finds timing and protocol faults in CAN and I2C logs. |
 
 ## Open source
 
