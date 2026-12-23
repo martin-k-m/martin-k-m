@@ -22,7 +22,7 @@ Looking for summer 2027 internships.
 | [**mkm-chip**](https://github.com/martin-k-m/mkm-chip) (Verilog, SystemVerilog) | A serial port, a clock-crossing FIFO and a register generator. **80,000 words crossed in order** in the testbench. |
 | [**mkm-can**](https://github.com/martin-k-m/mkm-can) (C, C++) | CAN, I2C and SPI libraries, timing analysis and a log checker. **No bound exceeded in 3.2 million simulated frames.** |
 | [**mkm-raft**](https://github.com/martin-k-m/mkm-raft) (Go) | A key-value store on Raft. **0 violations in 200 randomized fault runs**, about 48,000 operations. |
-| [**mkm-detect**](https://github.com/martin-k-m/mkm-detect) (Python, PyTorch) | Finds faulty Raft runs: a neural network against hand-written rules. **The rules win**, on held-out runs. |
+| [**mkm-detect**](https://github.com/martin-k-m/mkm-detect) (Python, PyTorch) | Fault detection study: a neural network **measured against a rule-based baseline** on held-out runs, split by seed. |
 | [**strata**](https://github.com/martin-k-m/strata) (Java) | A storage engine. Crash recovery tested by **cutting its log at all 3,003 lengths**. |
 | [**drift**](https://github.com/martin-k-m/drift) (Rust) | Compares tables by key, **published on crates.io**. |
 
