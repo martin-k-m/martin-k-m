@@ -30,4 +30,4 @@ Looking for summer 2027 internships.
 
 - [Opened a pull request to PyTorch TorchRL](https://github.com/pytorch/rl/pull/4933) that cuts a replay sampler's sample call **from 503 ms to 129 ms** by no longer padding every trajectory to the longest one.
 - [Opened a pull request to Meta's LibCST](https://github.com/Instagram/LibCST/pull/1519) fixing a crash when pickling two matcher types, with a test.
-- Reported two bugs in etcd's watch code: [a watcher that is never removed](https://github.com/etcd-io/etcd/issues/22294) and [a possible panic on Windows](https://github.com/etcd-io/etcd/issues/22296).
+- Reported a [watcher leak in etcd](https://github.com/etcd-io/etcd/issues/22294) with a regression test that a project member confirmed fails without the fix.
