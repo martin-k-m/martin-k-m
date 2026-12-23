@@ -1,8 +1,16 @@
 # Martin Muskov
 
-I study electrical engineering at UC Santa Cruz (B.S., expected 2029). Alongside
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="header/trace-dark.svg">
+  <img alt="A simulated serial line sending the thirteen characters of MARTIN MUSKOV" src="header/trace-light.svg" width="100%">
+</picture>
+
+<sub>My UART transmitter, simulated, sending my name. Each byte is a low start bit, eight data bits lowest first and a high stop bit.</sub>
+
+I study electrical engineering at UC Santa Cruz (B.S., expected June 2029). Alongside
 classes I work part time as founder and software engineer at Quarter and as CTO
-at Achilles. I am looking for a software engineering internship for Summer 2027.
+at Achilles. I am looking for software and hardware
+engineering internships for summer 2027.
 
 ## What I build
 
@@ -13,9 +21,11 @@ that says what it does not do.
 | Project | What it is |
 |---|---|
 | [**quorum**](https://github.com/martin-k-m/quorum) (Go) | A replicated key-value store built on Raft from the protocol up, with a deterministic network simulator and a linearizability checker. Checked with 200 randomized fault runs: about 48,000 operations, 0 violations. Has a live dashboard in React, Go and Postgres. |
-| [**strata**](https://github.com/martin-k-m/strata) (Java) | An LSM-tree storage engine with a write-ahead log. Compaction commits by an atomic manifest rename. Crash recovery is tested by cutting the log at all 3,003 lengths and flipping each of 2,501 bytes. |
-| [**drift**](https://github.com/martin-k-m/drift) (Rust) | Compares two CSV files by key instead of by line, so a re-sorted export is not a thousand changes. No dependencies. Checked against a second, naive diff on random tables. |
 | [**quarry**](https://github.com/martin-k-m/quarry) (Python) | A SQL parser and executor over CSV files, standard library only. Checked against SQLite on random queries. |
+| [**strata**](https://github.com/martin-k-m/strata) (Java) | An LSM-tree storage engine with a write-ahead log. Compaction commits by an atomic manifest rename. Crash recovery is tested by cutting the log at all 3,003 lengths and flipping each of 2,501 bytes. |
+| [**sift**](https://github.com/martin-k-m/sift) (Python) | Queries CSV and JSONL from the terminal, standard library only. Filtering streams row by row. Checked against SQLite on random queries. |
+| [**drift**](https://github.com/martin-k-m/drift) (Rust) | Compares two CSV files by key instead of by line, so a re-sorted export is not a thousand changes. No dependencies. Checked against a second, naive diff on random tables. |
+| [**lincheck**](https://github.com/martin-k-m/lincheck) (Go) | quorum's linearizability checker, pointed at other systems: no violation in 7,200 operations against a 3-node etcd cluster with faults injected. |
 
 Newer work, still private: CAN and I2C libraries in C and C++, a UART and a
 register generator in Verilog and SystemVerilog, all tested in simulation.
