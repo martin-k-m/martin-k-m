@@ -25,7 +25,7 @@ that says what it does not do.
 ## Work
 
 - **[Quarter](https://quarterfi.com)** (founder and software engineer, part time,
-  since October 2026). I started it, and I design and build it. It began as a data tool in Python and SQLite, and I am
+  since October 2026). I started it, and I design and build it. I also built a data tool in Python and SQLite, and I am
   now building pre-release desktop apps for engineers.
 - **[Achilles](https://achilleshq.ai)** (CTO, part time, since May 2026). I
   built the engine of a pre-product security tool. It reports a flaw as proven only when a second, outside check confirms
