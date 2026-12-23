@@ -21,9 +21,9 @@ that says what it does not do.
 | Project | What it is |
 |---|---|
 | [**quorum**](https://github.com/martin-k-m/quorum) (Go) | A replicated key-value store built on Raft from the protocol up, with a deterministic network simulator and a linearizability checker. Checked with 200 randomized fault runs: about 48,000 operations, 0 violations. Has a live dashboard in React, Go and Postgres. |
-| [**quarry**](https://github.com/martin-k-m/quarry) (Python) | A SQL parser and executor over CSV files, standard library only. Checked against SQLite on random queries. |
+| [**quarry**](https://github.com/martin-k-m/quarry) (Python) | A SQL parser and executor over CSV files, standard library only. Filters, joins and grouping checked against SQLite on random queries. |
 | [**strata**](https://github.com/martin-k-m/strata) (Java) | An LSM-tree storage engine with a write-ahead log. Compaction commits by an atomic manifest rename. Crash recovery is tested by cutting the log at all 3,003 lengths and flipping each of 2,501 bytes. |
-| [**sift**](https://github.com/martin-k-m/sift) (Python) | Queries CSV and JSONL from the terminal, standard library only. Filtering streams row by row. Checked against SQLite on random queries. |
+| [**sift**](https://github.com/martin-k-m/sift) (Python) | Queries CSV and JSONL from the terminal, standard library only. Filtering streams row by row. Filtering and grouping checked against SQLite on random queries. |
 | [**drift**](https://github.com/martin-k-m/drift) (Rust) | Compares two CSV files by key instead of by line, so a re-sorted export is not a thousand changes. No dependencies. Checked against a second, naive diff on random tables. |
 | [**lincheck**](https://github.com/martin-k-m/lincheck) (Go) | quorum's linearizability checker, pointed at other systems: no violation in 7,200 operations against a 3-node etcd cluster with faults injected. |
 
