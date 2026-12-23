@@ -5,7 +5,7 @@ Looking for summer 2027 internships.
 
 ## Experience
 
-- **[Quarter](https://quarterfi.com)**, founder and software engineer. **Five desktop apps in Rust** for engineers (pre-release).
+- **[Quarter](https://quarterfi.com)**, founder and software engineer. **Six desktop apps in Rust** for engineers (pre-release).
 - **[Achilles](https://achilleshq.ai)**, software engineer, then CTO. Co-built the first product; then built a security tool
   that counts a bug as proven **only after a second program re-runs the attack**.
 - **Converge Insurance**, software engineer intern. Co-built an underwriting dashboard that is **still in use**.
