@@ -21,7 +21,7 @@ Looking for summer 2027 internships.
 |---|---|
 | [**quorum**](https://github.com/martin-k-m/quorum) (Go) | A key-value store on Raft. **0 violations in 200 randomized fault runs**, about 48,000 operations. |
 | [**canlite**](https://github.com/martin-k-m/canlite) (C) | CAN, I2C and SPI libraries with worst-case CAN timing analysis. **No bound exceeded in 3.2 million simulated frames.** |
-| [**rtl-uart**](https://github.com/martin-k-m/rtl-uart) (Verilog) | A serial port and a clock-crossing FIFO. **80,000 words crossed in order** in simulation. |
+| [**rtl-uart**](https://github.com/martin-k-m/rtl-uart) (Verilog) | A serial port and a clock-crossing FIFO. **80,000 words crossed in order** in the testbench. |
 | [**strata**](https://github.com/martin-k-m/strata) (Java) | A storage engine. Crash recovery tested by **cutting its log at all 3,003 lengths**. |
 | [**regforge**](https://github.com/martin-k-m/regforge) (SystemVerilog, Python) | One register map in; hardware block, C header and testbench out. **Its testbench caught every planted bug.** |
 | [**drift**](https://github.com/martin-k-m/drift) (Rust) | Compares tables by key, **published on crates.io**. |
