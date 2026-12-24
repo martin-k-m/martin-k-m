@@ -19,8 +19,8 @@ Looking for summer 2027 internships.
 
 | Project | What it is |
 |---|---|
-| [**mkm-chip**](https://github.com/martin-k-m/mkm-chip) (Verilog, SystemVerilog) | A serial port, a clock-crossing FIFO and a register generator. **80,000 words crossed in order** in the testbench. |
-| [**mkm-can**](https://github.com/martin-k-m/mkm-can) (C, C++) | CAN, I2C and SPI libraries, timing analysis and a log checker. **No bound exceeded in 3.2 million simulated frames.** |
+| [**mkm-chip**](https://github.com/martin-k-m/mkm-chip) (Verilog, SystemVerilog) | A five-stage RISC-V core that passes **all 43 rv32ui tests** and matches Spike on 1,000 random programs, plus a serial port, a clock-crossing FIFO and a register generator. |
+| [**mkm-can**](https://github.com/martin-k-m/mkm-can) (C, C++) | CAN, I2C and SPI libraries, a bootloader, an STM32F4 CAN driver and timing analysis. **0 bricked in 49,852 simulated power cuts.** |
 | [**mkm-raft**](https://github.com/martin-k-m/mkm-raft) (Go) | A key-value store on Raft. **0 violations in 200 randomized fault runs**, about 48,000 operations. |
 | [**mkm-detect**](https://github.com/martin-k-m/mkm-detect) (Python, PyTorch) | Fault detection study: a neural network **measured against a rule-based baseline** on held-out runs, split by seed. |
 | [**strata**](https://github.com/martin-k-m/strata) (Java) | A storage engine. Crash recovery tested by **cutting its log at every byte offset**. |
