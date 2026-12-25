@@ -21,7 +21,7 @@ All built with Claude Code.
 
 | Project | What it is |
 |---|---|
-| [**mkm-chip**](https://github.com/martin-k-m/mkm-chip) (Verilog, SystemVerilog) | A five-stage RISC-V core that passes **all 43 rv32ui tests** and matches Spike on 1,000 random programs, plus a serial port, a clock-crossing FIFO and a register generator. |
+| [**mkm-chip**](https://github.com/martin-k-m/mkm-chip) (Verilog, SystemVerilog) | A five-stage RISC-V core that passes **all 43 rv32ui tests** and matches Spike on 1,000 random programs, plus a serial port, a clock-crossing FIFO, a register generator and a CAN 2.0 protocol node. |
 | [**mkm-can**](https://github.com/martin-k-m/mkm-can) (C, C++) | CAN, I2C and SPI libraries, an STM32F4 CAN driver, timing analysis and a bootloader for an emulated Cortex-M3: **0 bricked in 49,852 simulated power cuts** on a flash model. |
 | [**mkm-raft**](https://github.com/martin-k-m/mkm-raft) (Go) | A key-value store on Raft, built from the protocol up, with a seeded fault simulator. |
 | [**packlab**](https://github.com/martin-k-m/packlab) (Python) | A model of a 13S4P battery pack and its test bench: **8 injected faults caught in 50 of 50 simulated packs**. |
